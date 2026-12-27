@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InfoNote.Core/InfoNote.Core.csproj" />
+    <Project Path="src/InfoNote/InfoNote.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InfoNote.Tests/InfoNote.Tests.csproj" />
+  </Folder>
+</Solution>
